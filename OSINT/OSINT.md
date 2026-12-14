@@ -46,7 +46,7 @@ This curated list has been compiled from over 20 different sources to provide a 
 - **[BeenVerified](https://www.beenverified.com/)**: People search engine for finding information about individuals, primarily focused on the United States.
 
 ## Username
-- **[Usersearch](https://usersearch.org)**: Search by username to find associated accounts on various platforms.
+- **[UserSearch](https://usersearch.com/)**: Research usernames, email addresses and phone numbers across public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - **[Namechk](https://namechk.com/)**: Check if a username is taken on various websites and social media platforms.
 
 ## Social Media
